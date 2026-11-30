@@ -21,6 +21,7 @@ projects, in the same spirit as
   packaged next to `phaser.min.js` and the bundled `game.js`.
 - `hello/src/main.js` — a minimal Hello World game (copied as
   `src/main.js`).
+- `example-claude.md` → `CLAUDE.md` and `example-assets-readme.md` → `assets_src/README.md`: a new game's graphics are `.aseprite` sources in `assets_src/` that WarpEngine Paint exports (`warpengine-paint`, the ttg plugin's `we-game-graphics` skill); never hand-written graphics data
 - `warp-template.json` — what the WarpEngine Toolbox's *New Game*
   copies from this repo ("Start from the template only"): the
   Makefile, the VS Code tasks and the Hello World. The toolbox writes
