@@ -25,7 +25,7 @@ projects, in the same spirit as
 - `warp-template.json` — what the WarpEngine Toolbox's *New Game*
   copies from this repo ("Start from the template only"): the
   Makefile, the VS Code tasks and the Hello World. The toolbox writes
-  `.woodpecker.yaml`, `metadata.json`, `README.md` and `.gitignore`
+  `.woodpecker.yaml`, `we.metadata.json`, `README.md` and `.gitignore`
   itself, so the new project builds and shows "Hello World" as is.
 
 There is no bundler and no `node_modules`: the pinned
